@@ -13,15 +13,22 @@ extra_javascript = [
 extra_css = [
   "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css",
 ]
-plugins = [
-  "search",
-  "tags",
-  { blog = { blog_dir = ".", post_url_format = "{slug}" } },
-  { minify = { minify_html = true, minify_js = true, js_files = [
-    "javascripts/katex.js",
-  ] } },
-  { "git-revision-date-localized" = { type = "timeago", enable_creation_date = true } },
-]
+
+[project.plugins.minify]
+minify_html = true
+minify_css = true
+
+[project.plugins.glightbox]
+auto_caption = true
+
+[project.plugins.git-revision-date-localized]
+type = "timeago"
+enable_creation_date = true
+fallback_to_build_date = true
+
+[project.plugins.blog]
+blog_dir = "."
+post_url_format = "{slug}"
 
 [project.theme]
 variant = "classic"
