@@ -19,7 +19,7 @@ Tech that I am using and used before
 
 :white_check_mark: Canon RF 35mm F1.8 Macro IS STM
 
-:white_check_mark: Canon RF 85mm F2 Marcro IS STM
+:white_check_mark: Canon RF 85mm F2 Macro IS STM
 
 :white_check_mark: Canon RF 24-105mm F4 L IS USM
 
