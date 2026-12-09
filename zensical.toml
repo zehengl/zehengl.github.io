@@ -7,11 +7,11 @@ copyright = "Copyright &copy; 2018 - 2026 Zeheng Li"
 nav = ["index.md", "uses.md"]
 extra_javascript = [
   "javascripts/katex.js",
-  "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js",
-  "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.19.1/katex.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.19.1/contrib/auto-render.min.js",
 ]
 extra_css = [
-  "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css",
+  "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.19.1/katex.min.css",
 ]
 
 [project.plugins.minify]
